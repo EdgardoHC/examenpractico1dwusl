@@ -1,0 +1,21 @@
+# Ignorar archivos de configuración sensibles
+config.php
+
+# Ignorar backups y archivos temporales
+*.bak
+*.tmp
+*.swp
+
+# Ignorar logs
+*.log
+
+# Ignorar directorios de caché
+/cache/
+vendor/
+node_modules/
+
+# Ignorar configuraciones locales de IDE/Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
